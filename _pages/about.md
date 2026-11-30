@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-I'm a [Stanford Science Fellow](https://stanfordsciencefellows.stanford.edu/) working in astrophysics. Prior to that, I completed my PhD student in Astronomy & Astrophysics at Harvard University, working with prof. [Charlie Conroy](https://scholar.harvard.edu/cconroy) and [Lars Hernquist](https://www.hernquist.group/) for which I received the 2026 [Trumpler Award](https://astrosociety.org/who-we-are/awards/robert-j-trumpler-award.html).
+I'm a [Stanford Science Fellow](https://stanfordsciencefellows.stanford.edu/) working in astrophysics. Prior to that, I completed my PhD student in Astronomy & Astrophysics at Harvard University, working with prof. [Charlie Conroy](https://scholar.harvard.edu/cconroy) and [Lars Hernquist](https://www.hernquist.group/) for which I received the [2026 Trumpler Award](https://astrosociety.org/who-we-are/awards/robert-j-trumpler-award.html).
 
 I study how the [stellar halo](https://arxiv.org/abs/2208.04327) and the [dark matter halo](https://iopscience.iop.org/article/10.3847/1538-4357/ac795f) of our Galaxy has been shaped by an ancient major merger, leading to the [warping of the disk](https://ui.adsabs.harvard.edu/abs/2023NatAs...7.1481H/abstract). I've also been thinking about [how to image the whole sky](https://ui.adsabs.harvard.edu/abs/2023arXiv230611784H/abstract) with the _Roman_ space telescope.
 
